@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MagicPin Strategic Outreach Deck</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=VT323&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #F8F8F8;
+      background-image: linear-gradient(#E5E5E5 2px, transparent 2px), linear-gradient(90deg, #E5E5E5 2px, transparent 2px);
+      background-size: 32px 32px;
+    }
+    ::selection {
+      background-color: #1C003D;
+      color: white;
+    }
+
+    .font-pixel { font-family: 'Press Start 2P', monospace; }
+    .font-body { font-family: 'Space Mono', monospace; }
+    .font-metric { font-family: 'VT323', monospace; }
+
+    .pixel-border { border: 4px solid #0F172A; }
+    .pixel-shadow { box-shadow: 6px 6px 0px #0F172A; }
+    .pixel-shadow-sm { box-shadow: 4px 4px 0px #0F172A; }
+    
+    .pixel-btn {
+      transition: all 0.1s linear;
+    }
+    .pixel-btn:hover {
+      transform: translate(2px, 2px);
+      box-shadow: 4px 4px 0px #0F172A;
+    }
+    .pixel-btn:active {
+      transform: translate(6px, 6px);
+      box-shadow: 0px 0px 0px #0F172A;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: inline-block;
+      white-space: nowrap;
+      animation: marquee 20s linear infinite;
+    }
+
+    /* Zigzag divider pattern */
+    .zigzag-divider {
+      height: 16px;
+      background: linear-gradient(135deg, #0F172A 25%, transparent 25%) -8px 0,
+                  linear-gradient(225deg, #0F172A 25%, transparent 25%) -8px 0,
+                  linear-gradient(315deg, #0F172A 25%, transparent 25%),
+                  linear-gradient(45deg, #0F172A 25%, transparent 25%);
+      background-size: 16px 16px;
+      background-color: transparent;
+    }
+  </style>
+</head>
+<body class="min-h-screen text-[#0F172A]">
+
+  <main class="max-w-6xl mx-auto px-4 py-16 space-y-32">
+    
+    <!-- SLIDE 1: INTRODUCTION & HOOK -->
+    <section class="relative pt-12">
+      <div class="mb-12">
+        <h2 class="font-pixel text-[#1C003D] text-4xl mb-6 tracking-tight">MAGICPIN</h2>
+        <div class="font-body text-xl leading-relaxed max-w-4xl bg-white pixel-border pixel-shadow p-6">
+          <p><strong>Hi, I'm Kunj & here's what stands out about MagicPin:</strong></p>
+          <br/>
+          <p>You've built a <strong>hyperlocal discovery and rewards network</strong> with <strong>10M+ users</strong>, <strong>500K+ merchant partners</strong>, and <strong>20+ cities</strong> live. With hyperlocal delivery expansion, MagicPin Pay integration, and merchant SaaS tools, you're evolving from "cashback app" to <strong>"Hyperlocal Commerce OS."</strong></p>
+        </div>
+      </div>
+
+      <div class="space-y-6 mb-16 relative">
+        <div class="absolute -top-8 -right-4 bg-[#E12872] text-white pixel-border pixel-shadow px-4 py-2 rotate-[12deg] z-10">
+          <span class="font-pixel text-sm">HYPERLOCAL OS</span>
+        </div>
+        
+        <!-- Block 1 -->
+        <div class="flex items-center w-full">
+          <div class="h-16 bg-[#1C003D] pixel-border pixel-shadow flex items-center px-6 w-[100%] transition-all duration-500">
+            <span class="font-metric text-3xl text-white">10M+ Users</span>
+          </div>
+        </div>
+        <!-- Block 2 -->
+        <div class="flex items-center w-full">
+          <div class="h-16 bg-[#0F172A] pixel-border pixel-shadow flex items-center px-6 w-[70%] transition-all duration-500 delay-100">
+            <span class="font-metric text-3xl text-white">500K+ Merchants</span>
+          </div>
+        </div>
+        <!-- Block 3 -->
+        <div class="flex items-center w-full">
+          <div class="h-16 bg-[#1C003D] pixel-border pixel-shadow flex items-center px-6 w-[50%] transition-all duration-500 delay-200">
+            <span class="font-metric text-3xl text-white">20+ Cities Live</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="zigzag-divider w-full mb-8"></div>
+
+      <div class="overflow-hidden bg-[#0F172A] text-white py-4 pixel-border pixel-shadow">
+        <div class="animate-marquee font-pixel text-sm">
+          Hyperlocal Delivery Q4 2024 • MagicPin Pay Q1 2025 • Merchant SaaS Q2 2025 • 10M+ Users • 500K+ Merchants • Hyperlocal Delivery Q4 2024 • MagicPin Pay Q1 2025 • Merchant SaaS Q2 2025 • 10M+ Users • 500K+ Merchants • 
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: USER ANALYSIS -->
+    <section>
+      <div class="mb-12">
+        <h2 class="font-pixel text-3xl mb-4 bg-white inline-block px-4 py-2 pixel-border pixel-shadow">USER ANALYSIS</h2>
+        <p class="font-body text-lg bg-white p-4 pixel-border pixel-shadow max-w-4xl mt-4">
+          <strong>Who Explores, What They Need, How to Win</strong><br/>
+          MagicPin's base is social, deal-driven, and urban-centric. The unlock is tailoring the experience by segment: "Smart Deals" for hunters, "Friends' Activity" for explorers, "Local Loyalty" for regulars, and "Merchant Success" for partners.
+        </p>
+      </div>
+
+      <!-- Slide 2 Charts -->
+      <div id="slide2-charts" class="grid grid-cols-1 md:grid-cols-2 gap-8 relative">
+        
+        <!-- Chart 1: Pie Chart -->
+        <div class="bg-white pixel-border pixel-shadow p-6 flex flex-col items-center relative">
+          <h3 class="font-pixel text-sm absolute top-4 left-4">AGE MIX</h3>
+          <div id="chart1-pie" class="w-48 h-48 mt-8 relative rounded-full pixel-border overflow-hidden transition-all duration-500 ease-out" style="background: conic-gradient(transparent 0% 100%);">
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+               <div class="w-24 h-24 bg-white rounded-full pixel-border"></div>
+            </div>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-4 font-metric text-xl justify-center">
+            <div class="flex items-center gap-2"><div class="w-4 h-4 bg-[#1C003D] border-2 border-black"></div> 22-35: 70%</div>
+            <div class="flex items-center gap-2"><div class="w-4 h-4 bg-[#0F172A] border-2 border-black"></div> 35-50: 20%</div>
+            <div class="flex items-center gap-2"><div class="w-4 h-4 bg-[#F8F8F8] border-2 border-black"></div> Other: 10%</div>
+          </div>
+        </div>
+
+        <!-- Chart 2: Bar Chart -->
+        <div class="bg-white pixel-border pixel-shadow p-6 relative h-80 flex flex-col">
+          <h3 class="font-pixel text-sm mb-6">ENGAGEMENT SPLIT</h3>
+          <div class="flex-1 flex items-end justify-around gap-4 mt-8 pb-4 border-b-4 border-[#0F172A]">
+            <div class="flex flex-col items-center justify-end w-full h-full">
+              <span class="font-metric text-lg mb-2">Pay:10%</span>
+              <div class="anim-bar w-full bg-[#F8F8F8] pixel-border transition-all duration-[300ms] ease-linear" data-target-height="20%" style="height: 0%;"></div>
+            </div>
+            <div class="flex flex-col items-center justify-end w-full h-full">
+              <span class="font-metric text-lg mb-2">Del:15%</span>
+              <div class="anim-bar w-full bg-[#0F172A] pixel-border transition-all duration-[400ms] ease-linear" data-target-height="30%" style="height: 0%;"></div>
+            </div>
+            <div class="flex flex-col items-center justify-end w-full h-full">
+              <span class="font-metric text-lg mb-2">Book:25%</span>
+              <div class="anim-bar w-full bg-[#1C003D] pixel-border transition-all duration-[500ms] ease-linear" data-target-height="50%" style="height: 0%;"></div>
+            </div>
+            <div class="flex flex-col items-center justify-end w-full h-full">
+              <span class="font-metric text-lg mb-2">Disc:50%</span>
+              <div class="anim-bar w-full bg-[#1C003D] pixel-border transition-all duration-[600ms] ease-linear" data-target-height="80%" style="height: 0%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chart 3: Histogram -->
+        <div class="bg-white pixel-border pixel-shadow p-6 flex flex-col justify-center">
+          <h3 class="font-pixel text-sm mb-8">PAIN PRIORITY</h3>
+          <div class="space-y-6">
+            <div class="relative h-10 w-full border-r-4 border-dashed border-gray-300">
+              <div class="anim-histo absolute top-0 left-0 h-full bg-[#1C003D] pixel-border transition-all duration-[500ms] ease-linear flex items-center px-4" data-target-width="75%" style="width: 0%;">
+                <span class="font-metric text-white text-xl hidden md:block">Genuine Deals</span>
+              </div>
+              <span class="absolute right-2 top-1 font-metric text-2xl">75%</span>
+            </div>
+            <div class="relative h-10 w-full border-r-4 border-dashed border-gray-300">
+              <div class="anim-histo absolute top-0 left-0 h-full bg-[#0F172A] pixel-border transition-all duration-[500ms] ease-linear delay-100 flex items-center px-4" data-target-width="70%" style="width: 0%;">
+                <span class="font-metric text-white text-xl hidden md:block">Easy Redemption</span>
+              </div>
+              <span class="absolute right-2 top-1 font-metric text-2xl">70%</span>
+            </div>
+            <div class="relative h-10 w-full border-r-4 border-dashed border-gray-300">
+              <div class="anim-histo absolute top-0 left-0 h-full bg-[#F8F8F8] pixel-border transition-all duration-[500ms] ease-linear delay-200 flex items-center px-4" data-target-width="65%" style="width: 0%;">
+                <span class="font-metric text-xl hidden md:block">Merchant Quality</span>
+              </div>
+              <span class="absolute right-2 top-1 font-metric text-2xl">65%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chart 4: Segment Matrix -->
+        <div class="bg-white pixel-border pixel-shadow p-6 relative h-80 flex flex-col">
+          <h3 class="font-pixel text-sm absolute top-4 left-4 z-20">USER SEGMENTS</h3>
+          
+          <div class="flex-1 mt-12 relative border-l-4 border-b-4 border-[#0F172A] bg-gray-50/50">
+            <span class="absolute -left-8 top-1/2 -translate-y-1/2 -rotate-90 font-metric text-lg text-gray-400">Social</span>
+            <span class="absolute bottom-[-30px] left-1/2 -translate-x-1/2 font-metric text-lg text-gray-400">Deal Sensitivity</span>
+
+            <!-- Markers -->
+            <div class="anim-marker absolute w-6 h-6 bg-[#1C003D] pixel-border transition-all duration-[300ms] origin-center scale-0 opacity-0" 
+                 style="left: 30%; bottom: 70%; transform: translate(-50%, 50%);">
+              <div class="absolute top-[24px] left-1/2 -translate-x-1/2 bg-white border-2 border-[#0F172A] px-2 py-1 font-metric text-sm w-max">Deal Hunter</div>
+            </div>
+
+            <div class="anim-marker absolute w-6 h-6 bg-[#0F172A] pixel-border transition-all duration-[300ms] delay-100 origin-center scale-0 opacity-0" 
+                 style="left: 70%; bottom: 60%; transform: translate(-50%, 50%);">
+               <div class="absolute top-[24px] left-1/2 -translate-x-1/2 bg-white border-2 border-[#0F172A] px-2 py-1 font-metric text-sm w-max">Social Explorer</div>
+            </div>
+
+            <div class="anim-marker absolute w-6 h-6 bg-[#F8F8F8] pixel-border transition-all duration-[300ms] delay-200 origin-center scale-0 opacity-0" 
+                 style="left: 50%; bottom: 40%; transform: translate(-50%, 50%);">
+               <div class="absolute top-[24px] left-1/2 -translate-x-1/2 bg-white border-2 border-[#0F172A] px-2 py-1 font-metric text-sm w-max">Local Regular</div>
+            </div>
+
+            <div class="anim-marker absolute w-6 h-6 bg-white pixel-border transition-all duration-[300ms] delay-300 origin-center scale-0 opacity-0" 
+                 style="left: 80%; bottom: 80%; transform: translate(-50%, 50%);">
+               <div class="absolute top-[24px] left-1/2 -translate-x-1/2 bg-white border-2 border-[#0F172A] px-2 py-1 font-metric text-sm w-max">Merchant</div>
+            </div>
+
+            <!-- Callout Arrow -->
+            <svg id="growth-arrow" class="absolute w-full h-full pointer-events-none z-10 top-0 left-0 transition-opacity duration-300" style="opacity: 0; stroke: #0F172A; stroke-width: 4; stroke-dasharray: 8;">
+               <path d="M 35% 30% Q 50% 25% 65% 35%" fill="transparent" />
+               <polygon points="65%,35% 60%,33% 63%,29%" fill="#0F172A" stroke="none" />
+               <text x="50%" y="20%" text-anchor="middle" fill="#0F172A" stroke="none" class="font-pixel" font-size="8">GROWTH PATH</text>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SLIDE 3: COMPETITOR LANDSCAPE -->
+    <section>
+      <div class="mb-12">
+        <h2 class="font-pixel text-3xl mb-4 bg-white inline-block px-4 py-2 pixel-border pixel-shadow">COMPETITOR LANDSCAPE</h2>
+        <p class="font-body text-lg bg-white p-4 pixel-border pixel-shadow max-w-4xl mt-4">
+          MagicPin leads on <strong>Hyperlocal Rewards</strong> and <strong>Merchant Network</strong>. Zomato wins on food discovery scale. Swiggy competes on delivery logistics. Dineout focuses on dining deals. MagicPin's edge is cashback incentives, local focus, and emerging delivery/payments integration.
+        </p>
+      </div>
+
+      <div class="bg-white pixel-border pixel-shadow p-8 mt-12 relative flex flex-col items-center">
+        
+        <div class="absolute left-[-40px] top-1/2 -translate-y-1/2 -rotate-90 origin-center font-metric text-2xl tracking-widest whitespace-nowrap">
+          Rewards Integration (None ↔ Strong)
+        </div>
+        
+        <div class="w-full max-w-3xl aspect-square border-l-4 border-b-4 border-[#0F172A] relative bg-[#F8F8F8] grid grid-cols-2 grid-rows-2">
+          <!-- Quadrant Guidelines -->
+          <div class="border-r-4 border-b-4 border-dashed border-gray-300"></div>
+          <div class="border-b-4 border-dashed border-gray-300"></div>
+          <div class="border-r-4 border-dashed border-gray-300"></div>
+          <div></div>
+
+          <!-- Labels -->
+          <div class="absolute top-2 left-2 font-pixel text-[10px] text-gray-400">High Rewards<br/>Delivery-First</div>
+          <div class="absolute top-2 right-2 font-pixel text-[10px] text-gray-400 text-right">High Rewards<br/>Discovery-First</div>
+          <div class="absolute bottom-2 left-2 font-pixel text-[10px] text-gray-400">Low Rewards<br/>Delivery-First</div>
+          <div class="absolute bottom-2 right-2 font-pixel text-[10px] text-gray-400 text-right">Low Rewards<br/>Discovery-First</div>
+
+          <!-- Competitors Map -->
+          <div class="absolute w-6 h-6 bg-[#1C003D] pixel-border pixel-shadow-sm z-10" style="right: 10%; top: 10%;">
+            <span class="absolute top-8 left-1/2 -translate-x-1/2 font-metric text-2xl font-bold bg-white px-1">MagicPin</span>
+          </div>
+          
+          <div class="absolute w-5 h-5 bg-[#0F172A] pixel-border z-10" style="left: 60%; bottom: 50%;">
+            <span class="absolute top-6 left-1/2 -translate-x-1/2 font-metric text-xl bg-white px-1">Zomato</span>
+          </div>
+
+          <div class="absolute w-5 h-5 bg-[#0F172A] pixel-border z-10" style="left: 70%; bottom: 40%;">
+            <span class="absolute top-6 left-1/2 -translate-x-1/2 font-metric text-xl bg-white px-1">Swiggy</span>
+          </div>
+
+          <div class="absolute w-5 h-5 bg-[#0F172A] pixel-border z-10" style="left: 40%; bottom: 60%;">
+            <span class="absolute top-6 left-1/2 -translate-x-1/2 font-metric text-xl bg-white px-1">Dineout</span>
+          </div>
+
+          <div class="absolute w-5 h-5 bg-[#0F172A] pixel-border z-10" style="left: 30%; bottom: 30%;">
+            <span class="absolute top-6 left-1/2 -translate-x-1/2 font-metric text-xl bg-white px-1 whitespace-nowrap">Google Maps</span>
+          </div>
+        </div>
+
+        <div class="mt-8 font-metric text-2xl tracking-widest text-center">
+          Focus (Delivery-First ↔ Discovery-First)
+        </div>
+
+        <div class="w-full mt-12 flex flex-wrap gap-4 justify-center">
+           <div class="bg-white pixel-border px-4 py-2 font-pixel text-xs flex items-center gap-2">
+             <span>Cashback Rewards:</span>
+             <span class="text-[#1C003D]">MagicPin ✅</span> | Others ⚠️
+           </div>
+           <div class="bg-white pixel-border px-4 py-2 font-pixel text-xs flex items-center gap-2">
+             <span>Hyperlocal Focus:</span>
+             <span class="text-[#1C003D]">MagicPin ✅</span> | Others ⚠️
+           </div>
+           <div class="bg-white pixel-border px-4 py-2 font-pixel text-xs flex items-center gap-2">
+             <span>Merchant SaaS:</span>
+             <span class="text-[#1C003D]">MagicPin ✅</span> | Others N/A
+           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: STRATEGIC ANALYSIS (SWOT) -->
+    <section>
+      <h2 class="font-pixel text-3xl mb-12 bg-white inline-block px-4 py-2 pixel-border pixel-shadow">STRATEGIC ANALYSIS</h2>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+        <!-- SWOT Matrix -->
+        <div class="grid grid-cols-2 grid-rows-2 pixel-border pixel-shadow bg-white">
+          <div class="p-6 border-r-4 border-b-4 border-[#0F172A] bg-[#1C003D]/10">
+            <h3 class="font-pixel text-lg mb-4 text-[#1C003D]">STRENGTHS</h3>
+            <ul class="font-body text-sm space-y-2 list-disc list-inside">
+              <li>Strong merchant network (500K+)</li>
+              <li>Cashback model drives retention</li>
+              <li>Local focus in Tier 1/2</li>
+              <li>Discovery + delivery + payments</li>
+            </ul>
+          </div>
+          <div class="p-6 border-b-4 border-[#0F172A] bg-[#0F172A] text-white">
+            <h3 class="font-pixel text-lg mb-4 text-white">WEAKNESSES</h3>
+            <ul class="font-body text-sm space-y-2 list-disc list-inside">
+              <li>Less brand recall vs food giants</li>
+              <li>Limited pure delivery scale</li>
+              <li>Commission dependency</li>
+              <li>Managing 500K+ SMBs</li>
+            </ul>
+          </div>
+          <div class="p-6 border-r-4 border-[#0F172A] bg-[#F8F8F8]">
+            <h3 class="font-pixel text-lg mb-4">OPPORTUNITIES</h3>
+            <ul class="font-body text-sm space-y-2 list-disc list-inside">
+              <li>Hyperlocal delivery expansion</li>
+              <li>MagicPin Pay integration loop</li>
+              <li>SaaS tools as revenue stream</li>
+              <li>Tier 2/3 expansion + vernacular</li>
+            </ul>
+          </div>
+          <div class="p-6 bg-white">
+            <h3 class="font-pixel text-lg mb-4 text-red-600">THREATS</h3>
+            <ul class="font-body text-sm space-y-2 list-disc list-inside">
+              <li>Competitors adding rewards</li>
+              <li>Google Maps deals expansion</li>
+              <li>Regulatory changes</li>
+              <li>Economic downturn impacts</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Drivers -->
+        <div class="space-y-6 flex flex-col justify-between">
+          <div class="bg-white pixel-border pixel-shadow p-6 border-l-8 border-l-[#1C003D]">
+            <h4 class="font-pixel text-sm mb-2 flex items-center gap-2">🎮 USER DRIVER</h4>
+            <p class="font-metric text-2xl mb-2">Want Genuine Rewards, Easy Redemption, Social Discovery</p>
+            <p class="font-body text-sm text-gray-600 bg-gray-100 p-2 italic">So What: Lead with "Earn While You Explore" messaging and gamified rewards.</p>
+          </div>
+          <div class="bg-white pixel-border pixel-shadow p-6 border-l-8 border-l-[#0F172A]">
+            <h4 class="font-pixel text-sm mb-2 flex items-center gap-2">🕹️ PRODUCT DRIVER</h4>
+            <p class="font-metric text-2xl mb-2">Rewards + Delivery + Payments + SaaS Moat</p>
+            <p class="font-body text-sm text-gray-600 bg-gray-100 p-2 italic">So What: Invest in seamless MagicPin Pay integration and merchant SaaS tools.</p>
+          </div>
+          <div class="bg-white pixel-border pixel-shadow p-6 border-l-8 border-l-gray-400">
+            <h4 class="font-pixel text-sm mb-2 flex items-center gap-2">🎯 MARKET DRIVER</h4>
+            <p class="font-metric text-2xl mb-2">Tier 2/3 Adoption + Hyperlocal Commerce Growth</p>
+            <p class="font-body text-sm text-gray-600 bg-gray-100 p-2 italic">So What: Scale localized deals and vernacular support for non-metro expansion.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: CORE INSIGHT & OPPORTUNITY ZONES -->
+    <section>
+      <div class="relative mb-16">
+        <div class="absolute -top-6 -left-6 bg-[#1C003D] pixel-border pixel-shadow px-4 py-2 -rotate-6 z-10">
+          <span class="font-pixel text-white text-sm">KEY INSIGHT</span>
+        </div>
+        <div class="bg-white pixel-border border-[#1C003D] pixel-shadow p-10 pl-12 text-xl font-body leading-relaxed relative">
+          <p>MagicPin has built a strong hyperlocal discovery network but faces the risk of being "just another deals app." The unlock is evolving from "cashback platform" to <strong>"Hyperlocal Commerce OS"</strong>—using rewards to drive discovery, delivery to capture transactions, payments to close the loop, and SaaS to empower merchants.</p>
+        </div>
+      </div>
+
+      <h3 class="font-pixel text-xl mb-8">ACTIONABLE OPPORTUNITY ZONES:</h3>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white pixel-border border-[#0F172A] pixel-shadow p-6 relative pt-12 mt-4 hover:-translate-y-2 transition-transform">
+          <div class="absolute -top-6 left-6 text-4xl bg-white pixel-border p-2">🎮</div>
+          <h4 class="font-pixel text-sm mb-4 leading-relaxed">REWARDS FLYWHEEL</h4>
+          <p class="font-body text-sm bg-gray-100 p-3"><strong>Explore:</strong> Gamified rewards that incentivize discovery, transactions, and social sharing. Use data to personalize offers and increase LTV.</p>
+        </div>
+
+        <div class="bg-[#1C003D] pixel-border border-[#0F172A] pixel-shadow p-6 relative pt-12 text-white hover:-translate-y-2 transition-transform">
+          <div class="absolute -top-4 -right-4 bg-[#E12872] text-white pixel-border px-3 py-1 rotate-[12deg] z-10 font-pixel text-[10px]">EXPLORE</div>
+          <div class="absolute -top-6 left-6 text-4xl bg-white pixel-border p-2 text-black">🕹️</div>
+          <h4 class="font-pixel text-sm mb-4 leading-relaxed">DELIVERY + PAYMENTS INTEGRATION</h4>
+          <p class="font-body text-sm bg-black/20 p-3"><strong>Explore:</strong> Seamless loop from discovery → booking/delivery → payment → rewards. Position MagicPin as the only app needed for local commerce.</p>
+        </div>
+
+        <div class="bg-white pixel-border border-gray-400 pixel-shadow p-6 relative pt-12 mt-8 hover:-translate-y-2 transition-transform">
+          <div class="absolute -top-6 left-6 text-4xl bg-white pixel-border p-2">🎯</div>
+          <h4 class="font-pixel text-sm mb-4 leading-relaxed">MERCHANT SAAS REVENUE</h4>
+          <p class="font-body text-sm bg-gray-100 p-3"><strong>Explore:</strong> Scale simple, affordable SaaS tools for small businesses (analytics, inventory). Monetize via subscription or performance pricing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: CTA + CONTACT -->
+    <section class="pb-16 pt-8">
+      <div class="bg-white pixel-border pixel-shadow relative max-w-3xl mx-auto overflow-hidden text-center">
+        <div class="h-2 w-full bg-[#1C003D]"></div>
+        <div class="p-12">
+          <h2 class="font-pixel text-2xl md:text-3xl mb-8 leading-tight">LET'S BUILD THE<br/>HYPERLOCAL OS.</h2>
+          <p class="font-body text-lg mb-10 text-gray-700">
+            I'm currently looking for an internship for Summer 2026, and would be excited to work on problems like this with your team.
+          </p>
+
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-12">
+            <div class="text-left font-body text-sm bg-gray-100 p-4 pixel-border">
+              <p class="font-bold text-lg mb-2">Kunj Harjai</p>
+              <p>Kunj.24141@sscbs.du.ac.in</p>
+              <p>+91 93 109 29 096</p>
+            </div>
+
+            <div class="flex flex-col gap-4">
+              <a href="https://www.linkedin.com/in/kunjharjai/" target="_blank" rel="noopener noreferrer" class="pixel-btn inline-block bg-[#0F172A] text-white font-pixel text-xs px-6 py-4 pixel-border">
+                LINKEDIN →
+              </a>
+              <a href="https://calendly.com/kunjharjai13/30min" target="_blank" rel="noopener noreferrer" class="pixel-btn inline-block bg-[#1C003D] text-white font-pixel text-xs px-6 py-4 pixel-border">
+                SCHEDULE A CHAT →
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-[#E12872] text-white pixel-border inline-block px-4 py-2 font-metric text-xl rotate-1">
+            "I have some rough thoughts on Hyperlocal Commerce OS frameworks, happy to share if useful."
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            
+            // Trigger Pie Chart
+            const pie = entry.target.querySelector('#chart1-pie');
+            if(pie) pie.style.background = 'conic-gradient(#1C003D 0% 70%, #0F172A 70% 90%, #F8F8F8 90% 100%)';
+
+            // Trigger Bar Charts
+            const bars = entry.target.querySelectorAll('.anim-bar');
+            bars.forEach(bar => { bar.style.height = bar.getAttribute('data-target-height'); });
+
+            // Trigger Histograms
+            const histos = entry.target.querySelectorAll('.anim-histo');
+            histos.forEach(histo => { histo.style.width = histo.getAttribute('data-target-width'); });
+
+            // Trigger Matrix Markers
+            const markers = entry.target.querySelectorAll('.anim-marker');
+            markers.forEach(marker => {
+              marker.classList.remove('scale-0', 'opacity-0');
+              marker.classList.add('scale-100', 'opacity-100');
+            });
+
+            // Show Arrow
+            const arrow = entry.target.querySelector('#growth-arrow');
+            if(arrow) arrow.style.opacity = '1';
+
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.2 });
+
+      const chartsContainer = document.getElementById('slide2-charts');
+      if (chartsContainer) observer.observe(chartsContainer);
+    });
+  </script>
+</body>
+</html>
